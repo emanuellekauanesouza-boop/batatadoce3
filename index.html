@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Quarto Escuro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1 id="title">O Quarto Escuro</h1>
+        
+        <div class="screen">
+            <p id="story-text">Você acorda em uma sala fria e escura. O cheiro de mofo é forte. Há uma porta trancada à sua frente e uma mesa caindo aos pedaços no canto.</p>
+        </div>
+
+        <div id="choices-container" class="choices">
+            <button class="btn" onclick="makeChoice(1)">Examinar a mesa</button>
+            <button class="btn" onclick="makeChoice(2)">Tentar abrir a porta</button>
+            <button class="btn" onclick="makeChoice(3)">Olhar debaixo da cama</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
